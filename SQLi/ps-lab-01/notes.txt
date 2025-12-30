@@ -1,0 +1,7 @@
+Issue:-
+SQL injection vulnerability in product category filter
+
+SELECT * FROM products WHERE category = 'Gifts' AND released = 1
+
+Goal:-
+display one or more unreleased products
